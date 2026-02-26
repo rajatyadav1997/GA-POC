@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GA4 Test Website</title>
+
+  <!-- 🔹 Replace G-XXXXXXXXXX with your real GA4 Measurement ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background-color: #f4f6f9;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🚀 GA4 Test Website</h1>
+  <p>This page is used to generate Google Analytics 4 data.</p>
+
+  <button onclick="trackEvent()">Click Me (Track Event)</button>
+
+  <script>
+    function trackEvent() {
+      gtag('event', 'button_click', {
+        event_category: 'engagement',
+        event_label: 'test_button'
+      });
+      alert("Event Sent to GA4!");
+    }
+  </script>
+
+</body>
+</html>
